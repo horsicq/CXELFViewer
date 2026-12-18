@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CXELFViewer
+GenericName=Binary Viewer
+Comment=ELF (Executable and Linkable Format) viewer: console, terminal and native GUI
+Exec=cxelfviewer-gui %f
+Icon=cxelfviewer
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=CXELFViewer
